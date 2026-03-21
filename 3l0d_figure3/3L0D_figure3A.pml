@@ -18,10 +18,10 @@ set cartoon_fancy_sheets, 1
 show surface, all
 show cartoon, all
 set transparency, 0.5, all
-color yellow, 3l0dA01
-set surface_color, paleyellow, 3l0dA01
-color blue, 3l0dA02
-set surface_color, bluewhite, 3l0dA02
+color palegreen, 3l0dA01
+set surface_color, white, 3l0dA01
+color skyblue, 3l0dA02
+set surface_color, white, 3l0dA02
 
 select nadA, nad and chain A
 show sticks, nadA

@@ -2,7 +2,7 @@ set assembly 2
 fetch 3l0d
 bg_color white
 set depth_cue, 0
-remove solvent
+# remove solvent
 hide everything, 3l0d
 select 3l0dA, 3l0d and chain A
 select 3l0dB, 3l0d and chain B
@@ -22,7 +22,8 @@ show sticks, nadA
 util.cba(154,"nadA",_self=cmd)
 
 select binding_res, resi 9-13+35-36+79+98-103+122-123+153+316-317+320 and 3l0dA
-distance hbond, nadA, binding_res, mode=2
+distance hbond, nadA, binding_res or solvent, mode=2
+distance hbond_sol, solvent, binding_res, mode=2
 # hide labels, hbond
 cmd.color_deep("yellow", 'hbond', 0)
 show sticks, binding_res and 3l0dA
