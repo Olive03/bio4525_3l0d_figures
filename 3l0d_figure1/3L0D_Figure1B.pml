@@ -18,8 +18,8 @@ show sticks, nadA
 util.cba(154,"nadA",_self=cmd)
 
 show cartoon, 3l0dA
-color yellow, 3l0dA01
-color blue, 3l0dA02 
+color splitpea, 3l0dA01
+color marine, 3l0dA02 
 
 set_view (\
      0.608129799,   -0.188483417,    0.771136224,\

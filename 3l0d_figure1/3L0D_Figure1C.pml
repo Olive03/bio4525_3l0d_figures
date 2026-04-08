@@ -18,10 +18,10 @@ set cartoon_fancy_sheets, 1
 show surface, all
 show cartoon, all
 set transparency, 0.3, all
-color yellow, 3l0dA01
-set surface_color, paleyellow, 3l0dA01
-color blue, 3l0dA02
-set surface_color, bluewhite, 3l0dA02
+color splitpea, 3l0dA01
+set surface_color, palegreen, 3l0dA01
+color marine, 3l0dA02
+set surface_color, palecyan, 3l0dA02
 
 show sticks, nadA
 util.cba(154,"nadA",_self=cmd)
